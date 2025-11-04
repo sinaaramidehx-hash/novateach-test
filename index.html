@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaTech - راهکارهای مدرن وب</title>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    /* ---------- ریست و پایه ---------- */
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+    body { font-family:'Vazirmatn',sans-serif; background:#f9fafb; color:#1f2937; line-height:1.6; }
+    a { text-decoration:none; color:inherit; }
+    img { max-width:100%; display:block; }
+
+    /* ---------- کانتینر ---------- */
+    .container { max-width:1200px; margin:0 auto; padding:0 1rem; }
+
+    /* ---------- هدر ---------- */
+    header { background:#fff; box-shadow:0 2px 10px rgba(0,0,0,.08); position:sticky; top:0; z-index:100; }
+    .header-inner { display:flex; justify-content:space-between; align-items:center; padding:1rem 0; }
+    .logo { font-size:1.8rem; font-weight:700; color:#2563eb; }
+    nav ul { display:flex; gap:2rem; list-style:none; }
+    nav a { font-weight:500; color:#4b5563; position:relative; transition:color .3s; }
+    nav a::after { content:''; position:absolute; bottom:-6px; left:0; width:0; height:2px; background:#3b82f6; transition:width .3s; }
+    nav a:hover, nav a.active { color:#1e40af; }
+    nav a:hover::after, nav a.active::after { width:100%; }
+
+    /* ---------- هیرو ---------- */
+    .hero { background:linear-gradient(135deg,#dbeafe,#bfdbfe); text-align:center; padding:5rem 0; }
+    .hero h1 { font-size:2.8rem; margin-bottom:.75rem; color:#1e40af; font-weight:700; }
+    .hero p { font-size:1.2rem; max-width:700px; margin:0 auto 1.5rem; color:#1e40af; }
+    .btn { background:#3b82f6; color:#fff; padding:.8rem 2rem; border-radius:.5rem; font-weight:600; transition:all .3s; display:inline-block; }
+    .btn:hover { background:#2563eb; transform:translateY(-2px); }
+
+    /* ---------- کارت‌ها ---------- */
+    .brands { padding:4rem 0; background:#f1f5f9; }
+    .section-title { text-align:center; font-size:2rem; margin-bottom:2.5rem; color:#1e293b; font-weight:600; }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:1.5rem; }
+    .card { background:#fff; border:1px solid #e2e8f0; border-radius:1rem; padding:2rem; text-align:center; transition:transform .4s,box-shadow .4s; }
+    .card:hover { transform:translateY(-8px); box-shadow:0 12px 25px rgba(0,0,0,.1); }
+    .card .icon { font-size:3rem; margin-bottom:.75rem; color:#3b82f6; }
+    .card h3 { font-size:1.35rem; margin-bottom:.5rem; color:#1e293b; }
+    .card p { font-size:.95rem; color:#64748b; }
+
+    /* ---------- فوتر ---------- */
+    footer { background:#0f172a; color:#cbd5e1; text-align:center; padding:2rem 0; font-size:.9rem; }
+    footer strong { color:#60a5fa; }
+
+    /* ---------- ریسپانسیو ---------- */
+    @media (max-width:992px) {
+      .hero h1 { font-size:2.4rem; }
+      nav ul { gap:1.5rem; }
+    }
+    @media (max-width:768px) {
+      .header-inner { flex-direction:column; gap:1rem; }
+      .hero { padding:3rem 0; }
+      .hero h1 { font-size:2rem; }
+      .section-title { font-size:1.8rem; }
+    }
+    @media (max-width:480px) {
+      .hero h1 { font-size:1.8rem; }
+      .hero p { font-size:1.1rem; }
+      .btn { padding:.7rem 1.6rem; font-size:.95rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- هدر -->
+  <header>
+    <div class="container header-inner">
+      <div class="logo"><a href="#">NovaTech</a></div>
+      <nav>
+        <ul>
+          <li><a href="#" class="active">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- هیرو -->
+  <section class="hero">
+    <div class="container">
+      <h1>ما راهکارهای مدرن وب می‌سازیم</h1>
+      <p>با تکنولوژی‌های روز، تجربه‌ای بی‌نقص برای کاربران شما خلق می‌کنیم.</p>
+      <a href="#" class="btn">شروع همکاری</a>
+    </div>
+  </section>
+
+  <!-- کارت‌ها -->
+  <section class="brands">
+    <div class="container">
+      <h2 class="section-title">برندهای همکار</h2>
+      <div class="cards">
+        <div class="card">
+          <div class="icon">Web</div>
+          <h3>آلفا وب</h3>
+          <p>طراحی سایت‌های حرفه‌ای با تمرکز بر UX/UI</p>
+        </div>
+        <div class="card">
+          <div class="icon">App</div>
+          <h3>بتا اپ</h3>
+          <p>اپلیکیشن‌های موبایل با عملکرد بالا</p>
+        </div>
+        <div class="card">
+          <div class="icon">Cloud</div>
+          <h3>گاما کلود</h3>
+          <p>زیرساخت ابری امن و مقیاس‌پذیر</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- فوتر -->
+  <footer>
+    <div class="container">
+      <p>طراحی و توسعه توسط <strong>Sina Aramideh</strong> © 2025</p>
+    </div>
+  </footer>
+
+  <script>
+    // فعال‌سازی لینک منو
+    document.addEventListener('DOMContentLoaded', () => {
+      const links = document.querySelectorAll('nav a');
+      links.forEach(link => {
+        link.addEventListener('click', e => {
+          e.preventDefault();
+          links.forEach(l => l.classList.remove('active'));
+          link.classList.add('active');
+        });
+      });
+    });
+  </script>
+</body>
+</html>
